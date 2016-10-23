@@ -1,2 +1,1 @@
-***
 © ENDLESS - Serverless Ecommerce Platform
