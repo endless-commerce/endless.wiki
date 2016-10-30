@@ -4,3 +4,6 @@
   * `serverless deploy -v`
   
 There you go, you have your first eCommerce platform. Enjoy it !
+
+You can also deploy only the frontend with this command : 
+  * `serverless deploy frontend`
